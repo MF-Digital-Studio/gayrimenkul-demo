@@ -1,7 +1,5 @@
 
-  # .
-
-  This is a code bundle for .. The original project is available at https://www.figma.com/design/Kt96E9HvWJ7zKddCrshbAN/..
+  # Gayrimenkul Demo
 
   ## Running the code
 
